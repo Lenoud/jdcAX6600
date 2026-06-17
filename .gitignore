@@ -1,0 +1,11 @@
+# Local captures / diagnostics (do not publish)
+*.pcap
+*.pcapng
+*.cap
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.log
+*.tmp
